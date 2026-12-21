@@ -18,7 +18,7 @@ A FinTech company needs a consolidated financial audit report for its CFO. Howev
 
 The challenge is to extract reliable transaction data, identify currently active users, handle missing exchange rates, reconcile financial records and generate accurate financial summaries.
 
-## Project Solution
+## Project Solution 
 
 An end-to-end data processing workflow was developed using Python, SQL and Pandas.
 
